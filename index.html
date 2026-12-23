@@ -1,0 +1,83 @@
+<!doctype html><html lang="en" data-mechanism="godly"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VibeProof. Prove the vibe built something real.</title>
+<meta name="description" content="An evidence checker for AI built apps. Paste your submission text and see which claims a judge can actually verify.">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="mechanism.css">
+<link rel="stylesheet" href="audit-fix.css"></head><body>
+<header><a class="brand" href="#top"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>VibeProof</a>
+<button id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></header>
+<nav id="menu" aria-hidden="true">
+<a href="#checker">The checker <i>→</i></a><a href="#claims">Claim by claim <i>→</i></a><a href="#proof">Proof <i>→</i></a><a href="#window">Build window <i>→</i></a>
+<p>Concept prototype. Rebuild fresh inside the event window.</p></nav>
+
+<main id="top">
+<section class="hero"><div class="heroCopy">
+<p class="eyebrow">AI Vibecoding Hackathon prep · $5,000 first prize · 21 to 25 Feb 2027</p>
+<h1>You vibed it.<br><em>Now prove it.</em></h1>
+<p class="lead">VibeProof reads your submission text the way a tired judge does. It marks which claims come with evidence a stranger can open, which are hype, and what to fix before the deadline. Everything runs locally in this page.</p>
+<div class="cta"><a class="btn" href="#checker">Check my evidence</a><a class="btn ghost" href="#proof">See what is real</a></div>
+<ul class="facts"><li><b>8</b> evidence checks</li><li><b>0</b> uploads, all local</li><li><b>1</b> proof pack out</li><li><b>Worldwide</b> online</li></ul>
+</div>
+<div class="stage" aria-hidden="true"><div class="tilt" id="tilt">
+<div class="seal"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+<strong id="heroScore">-</strong><span id="heroGrade">Paste a submission to score it</span></div>
+<div class="floatCard f1">Demo link<b>openable</b></div>
+<div class="floatCard f2">Tests<b>14 passed</b></div>
+<div class="floatCard f3">Limits<b>stated plainly</b></div>
+</div></div></section>
+
+<section id="checker" class="panel"><div class="secHead"><p class="eyebrow">The checker</p><h2>Paste it like a judge will read it</h2>
+<p>Your README, Devpost text or submission draft. VibeProof checks for evidence, not quality. A high score means proof is present. It never means the app works.</p></div>
+<div class="grid">
+<div class="card controls">
+<label>Build name<input id="title" value="My vibecoded build"></label>
+<label>Submission text<textarea id="text" rows="14" placeholder="What it does, for whom, demo link, repo link, tests, limits, how AI was used, setup steps, build dates"></textarea></label>
+<div class="row"><button class="btn" id="check">Check evidence</button>
+<button class="btn ghost" id="sampleStrong">Strong sample</button>
+<button class="btn ghost" id="sampleWeak">Hype sample</button></div>
+<p id="meta" class="note"></p>
+</div>
+<div class="results">
+<div class="card scoreCard"><div class="donut"><svg viewBox="0 0 120 120"><circle class="ringBg" cx="60" cy="60" r="50"/><circle id="ring" class="ring" cx="60" cy="60" r="50"/></svg>
+<div><strong id="score">-</strong><span id="grade">Not checked yet</span></div></div>
+<ul id="checks" class="checks"><li class="note">Eight checks will appear here, each one something a judge can verify without trusting you.</li></ul></div>
+<div class="card"><h3>Fix these first</h3><ul id="fixes" class="fixes"><li class="note">Missing evidence and hype phrases land here, in the order a judge would trip over them.</li></ul></div>
+</div></div></section>
+
+<section id="claims" class="panel"><div class="secHead"><p class="eyebrow">Claim by claim</p><h2>Every sentence, supported or not</h2></div>
+<div class="grid">
+<div class="card"><h3>Sentences</h3><ul id="claimList" class="claims"><li class="note">Run the checker and each claim is marked supported when it carries a link, a test, a number or a stated limit.</li></ul></div>
+<div class="card"><h3>Proof pack</h3><p class="note">A markdown pack you can paste into your submission, with the gaps left visible on purpose. The hash lets you show the pack did not change after you shared it.</p>
+<pre id="pack">Run the checker to generate your proof pack.</pre>
+<p class="note">SHA-256 <code id="hash">-</code></p>
+<div class="row"><button class="btn" id="copyPack">Copy proof pack</button>
+<button class="btn ghost" id="downloadPack">Download .md</button></div></div>
+</div></section>
+
+<section id="proof" class="panel"><div class="secHead"><p class="eyebrow">Proof of functionality</p><h2>What runs, what is sample, what is not here</h2></div>
+<div class="proofGrid">
+<article class="card"><h3><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg>Implemented and testable</h3><ul>
+<li>Local evidence analysis: eight checks, hype detection, link and number extraction, claim marking.</li>
+<li>Proof pack generation in markdown, with a real SHA-256 hash from Web Crypto.</li>
+<li>Strong and hype samples so the difference is visible in one click.</li>
+<li>Tests in tests.mjs cover scoring, hype penalties and pack contents.</li></ul></article>
+<article class="card"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg>Sample and modelled</h3><ul>
+<li>Samples are invented. The score is a completeness model, not a judging prediction.</li>
+<li>Pattern matching can be fooled by keyword stuffing. It checks presence, not truth.</li>
+<li>Dates and prizes come from public listings checked 23 Dec 2026.</li></ul></article>
+<article class="card"><h3><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>Not yet, on purpose</h3><ul>
+<li>Prebuilt work is not permitted as the entry. This concept must be rebuilt fresh in the organiser repo from 21 Feb.</li>
+<li>No account, no signup, no submission. Nothing leaves this page.</li>
+<li>No verification that a demo link works or a video is genuine. That needs a human or a live fetch, stated plainly.</li></ul></article>
+</div></section>
+
+<section id="window" class="panel window"><div class="secHead"><p class="eyebrow">Build window</p><h2 id="phase">Prep the proof habit now</h2><p id="phaseNote" class="note"></p></div>
+<ol class="timeline">
+<li><b>21 Feb 2027</b><span>AI credits and your fresh repository land. Start the evidence log the same hour.</span></li>
+<li><b>22 Feb, 23:59 IST</b><span>Idea submission deadline. One sentence, one user, one problem.</span></li>
+<li><b>24 Feb, 23:59 IST</b><span>Final app submission. Demo, repo, tests and limits already written, not rushed.</span></li>
+<li><b>25 Feb 2027</b><span>Winners announced. First prize $5,000 cash plus matching AI credits, then $2,000 and $1,000.</span></li></ol>
+<p class="note">Sources checked 23 Dec 2026: endangered.dev official event page and public listings. Confirm eligibility, team size and repo rules on the official site. Teams of 1 to 4, worldwide, free, an endangered.dev account is required to take part. Nothing here registers you.</p>
+</section></main>
+<footer>VibeProof, a concept prototype. The entry version gets built fresh, inside the window, with its own proof pack.</footer>
+<script type="module" src="app.js"></script><script src="audit-fix.js" defer></script></body></html>
