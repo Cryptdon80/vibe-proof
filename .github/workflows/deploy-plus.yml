@@ -1,7 +1,8 @@
-name: Deploy plus zip
+name: Deploy vibe live3d zip
 on:
   push:
-    paths: ["vibeproof-plus-20261225.zip"]
+    paths: ["vibeproof-live3d.zip"]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -9,12 +10,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extract plus zip over site files
+      - name: Extract live3d zip over site files
         run: |
-          unzip -o vibeproof-plus-20261225.zip
-          rm vibeproof-plus-20261225.zip
+          set -e
+          mkdir -p /tmp/x
+          unzip -o -q vibeproof-live3d.zip -d /tmp/x
+          SRC=/tmp/x
+          if [ ! -e /tmp/x/index.html ] && [ $(find /tmp/x -mindepth 1 -maxdepth 1 | wc -l) -eq 1 ]; then D=$(find /tmp/x -mindepth 1 -maxdepth 1 -type d); if [ -n "$D" ]; then SRC="$D"; fi; fi
+          rm -rf "$SRC/.git" "$SRC/.github" "$SRC/__MACOSX"
+          cp -a "$SRC"/. .
+          rm -rf __MACOSX vibeproof-live3d.zip
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Deploy plus upgrade" || echo "No changes"
-          git push
+          git diff --cached --quiet || (git commit -m "Deploy vibe live3d" && git push)
