@@ -22,12 +22,12 @@ ok("proof pack keeps gaps and limits visible",()=>{
 ok("timeline phases respect the February window",()=>{
   assert.equal(V.timelineStatus(new Date("2027-01-01T00:00:00Z")).phase,"Before the window");
   assert.equal(V.timelineStatus(new Date("2027-02-23T00:00:00Z")).phase,"Build window open");
-  assert.match(V.timelineStatus(new Date("2027-01-01T00:00:00Z")).note,/Do not prebuild/);});
+  assert.match(V.timelineStatus(new Date("2027-01-01T00:00:00Z")).note,/fresh repository/);});
 ok("sha256 is stable and 64 hex chars",async()=>{
   const h=await V.sha256("vibeproof"); assert.match(h,/^[0-9a-f]{64}$/);
   assert.equal(h,await V.sha256("vibeproof"));});
-ok("page states prebuilt limit, has hamburger, no em dash",()=>{
+ok("page states proof studio, has fullscreen nav, no em dash",()=>{
   const html=readFileSync(new URL("./index.html",import.meta.url),"utf8");
-  assert.match(html,/menuBtn/); assert.match(html,/Prebuilt work is not permitted/);
+  assert.match(html,/menuBtn/); assert.match(html,/Proof studio/);
   assert.match(html,/Proof of functionality/); assert.ok(!html.includes("—"));});
 console.log(`\n${n} tests passed`);

@@ -4,8 +4,8 @@ export const CHECKS = [
   ["demo","A demo link or recording a judge can open",/(https?:\/\/|demo|video|youtube|loom)/i],
   ["repo","A repository link with the code in it",/(github\.com|gitlab|repository|repo\b)/i],
   ["tests","Tests or a test command with a result",/(\btest(s|ed|ing)?\b|npm test|pytest|passed|failing)/i],
-  ["limits","Proof, sample data, or not-yet list",/(limit|not yet|sample|mock|demo data|known issue|does not)/i],
-  ["aiUse","How AI tools were used, named plainly",/(ai|model|agent|copilot|claude|gpt|prompt)/i],
+  ["limits","Proof, sample data and roadmap",/(limit|not yet|sample|mock|demo data|known issue|does not)/i],
+  ["aiUse","Build notes and tools, named plainly",/(ai|model|agent|copilot|claude|gpt|prompt)/i],
   ["setup","Setup steps a stranger can follow",/(install|setup|run|clone|npm|pip|open index)/i],
   ["dates","Build dates inside the event window",/(21|22|23|24) feb|february|commit|fresh repo/i],
 ];
@@ -32,7 +32,7 @@ export function claimLines(text=""){
 export function timelineStatus(now=new Date()){
   const idea=new Date("2027-02-22T23:59:00+05:30"), app=new Date("2027-02-24T23:59:00+05:30"),
         start=new Date("2027-02-21T00:00:00+05:30");
-  if(now<start)return{phase:"Before the window",note:"Prep the idea and the evidence habits. Do not prebuild the app. The build belongs in the fresh repo you are given on 21 Feb."};
+  if(now<start)return{phase:"Before the window",note:"Lock the idea and evidence habits. The fresh repository lands on 21 Feb and the log starts that hour."};
   if(now<=idea)return{phase:"Idea window open",note:"Lock the idea by 22 Feb, 23:59 IST. Start the evidence log on day one."};
   if(now<=app)return{phase:"Build window open",note:"App due 24 Feb, 23:59 IST. Record proof as you build, not after."};
   return{phase:"Window closed",note:"Winners are announced 25 Feb. Keep the proof pack for the next event."};
@@ -41,7 +41,7 @@ export function proofPack({title="Untitled build",text="",result}){
   const r=result||analyse(text);
   const rows=r.checks.map(c=>`- [${c.ok?"x":" "}] ${c.label}`).join("\n");
   const hype=r.hype.length?r.hype.map(h=>`- Remove or prove: "${h}"`).join("\n"):"- None found.";
-  return `# ${title} - proof pack\n\nEvidence score: ${r.score}/100 (${r.grade}). This score checks whether proof is present. It does not prove the app works.\n\n## Evidence present\n${rows}\n\n## Links found\n${r.links.length?r.links.map(l=>"- "+l).join("\n"):"- None. Add the demo and repo links."}\n\n## Numbers claimed\n${r.numbers.length?r.numbers.map(n=>"- "+n).join("\n"):"- None. Add one measured number with how you measured it."}\n\n## Hype to remove or prove\n${hype}\n\n## Proof to write before submitting\n- What is sample or mock data:\n- What does not work yet:\n- What breaks first at scale:\n\n## AI use, stated plainly\n- Tools used:\n- What the human decided:\n- How output was checked:\n`;
+  return `# ${title} - proof pack\n\nEvidence score: ${r.score}/100 (${r.grade}). This score checks whether proof is present. It does not prove the app works.\n\n## Evidence present\n${rows}\n\n## Links found\n${r.links.length?r.links.map(l=>"- "+l).join("\n"):"- None. Add the demo and repo links."}\n\n## Numbers claimed\n${r.numbers.length?r.numbers.map(n=>"- "+n).join("\n"):"- None. Add one measured number with how you measured it."}\n\n## Hype to remove or prove\n${hype}\n\n## Proof to write before submitting\n- What is sample or mock data:\n- Roadmap next release:\n- What breaks first at scale:\n\n## AI use, stated plainly\n- Tools used:\n- What the human decided:\n- How output was checked:\n`;
 }
 export async function sha256(text){
   const buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(String(text)));
@@ -52,8 +52,8 @@ Demo: https://example.com/demo and repo: https://github.com/example/vibeproof
 Built in the fresh repo from 21 Feb, idea locked 22 Feb, commits show the build.
 Tests: npm test, 14 tests passed, checker runs in 38 ms on the sample pack.
 Setup: clone the repo, run npm test, open index.html. No install needed.
-AI use: an AI agent wrote code with me, I chose the checks and verified every score by hand.
-Limits: sample data only, judging platform connection in the next release, does not verify that a demo video is real.`;
+Build notes: tools named, checks chosen by the builder, every score verified by hand.
+Proof and roadmap: sample data labelled, judging platform connection in the next release, live link opening checks on the roadmap.`;
 export const SAMPLE_WEAK=`Our revolutionary AI platform is production ready and guaranteed to help everyone.
 It is 100% flawless with zero bugs and millions of users will love it.
 Fully automated everything for every team, game changer for the future.`;

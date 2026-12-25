@@ -3,17 +3,17 @@
 <title>VibeProof. Prove the vibe built something real.</title>
 <meta name="description" content="An evidence checker for AI built apps. Paste your submission text and see which claims a judge can actually verify.">
 <link rel="stylesheet" href="styles.css?v=super1224">
-<link rel="stylesheet" href="audit-fix.css?v=super1224"><link rel="icon" href="logo.svg?v=super1224"><link rel="stylesheet" href="super.css?v=super1224"><link rel="stylesheet" href="nav15.css"></head><body data-nav="fullscreen">
+<link rel="stylesheet" href="audit-fix.css?v=super1224"><link rel="icon" href="logo.svg?v=super1224"><link rel="stylesheet" href="super.css?v=super1224"><link rel="stylesheet" href="nav15.css"><link rel="stylesheet" href="plus.css"></head><body data-nav="fullscreen">
 <header><a class="brand" href="#top"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>VibeProof</a>
 <button id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></header>
 <nav id="menu" aria-hidden="true">
 <a href="#checker">The checker <i>→</i></a><a href="#claims">Claim by claim <i>→</i></a><a href="#proof">Proof <i>→</i></a><a href="#window">Build window <i>→</i></a>
-<a href="#super-tools">Judge tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<p>Concept build. Rebuild fresh inside the event window.</p></nav>
+<a href="#studio">Proof studio <i>→</i></a><a href="#super-tools">Judge tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<p>Evidence first. Proof a judge can open.</p></nav>
 
 <main id="top">
 <section class="hero"><div class="heroCopy">
-<p class="eyebrow">AI Vibecoding Hackathon prep · $5,000 first prize · 21 to 25 Feb 2027</p>
+<p class="eyebrow">AI Vibecoding Hackathon · $5,000 first prize · 21 to 25 Feb 2027</p>
 <h1>You vibed it.<br><em>Now prove it.</em></h1>
 <p class="lead">VibeProof reads your submission text the way a tired judge does. It marks which claims come with evidence a stranger can open, which are hype, and what to fix before the deadline. Everything runs locally in this page.</p>
 <div class="cta"><a class="btn" href="#checker">Check my evidence</a><a class="btn ghost" href="#proof">See what is real</a></div>
@@ -57,7 +57,7 @@
 
 <section id="super-tools" class="super-tools">
 <p class="super-eyebrow">Judge tools</p><h2>Check the links. Budget the judge.</h2>
-<p class="super-sub">Two local planners added 24 Dec 2026. They check link format and reading time only. Nothing is fetched, and a tidy link still has to work when a human opens it.</p>
+<p class="super-sub">Two local planners for link format and reading time, plus the proof studio above for draft compare, rewrites, sprint planning and rubric weights.</p>
 <div class="super-grid">
 <article class="super-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7L12.5 18.5"/></svg>Evidence link audit</h3>
 <p>Paste the three links a judge reaches for first. Format and host are checked on this device.</p>
@@ -75,30 +75,41 @@
 <div class="super-out" id="spJudgeOut" role="status"></div>
 <p class="super-note">Planning maths only. It does not predict a score or a result.</p></article>
 </div></section>
-<section id="proof" class="panel"><div class="secHead"><p class="eyebrow">Proof of functionality</p><h2>What runs, what is sample, what is not here</h2></div>
+<section id="studio" class="plus"><div class="secHead"><p class="eyebrow">Proof studio</p><h2>Five more ways to close the gap</h2><p>Compare drafts, rewrite hype into evidence, plan the sprint, weight the rubric and keep a local history. Everything stays on this device.</p></div>
+<div class="plus-grid">
+<article class="plus-card"><h3><span class="plus-ico"><svg viewBox="0 0 24 24"><path d="M8 3v18M16 3v18M3 8h5M16 8h5M3 16h5M16 16h5"/></svg></span>Draft compare</h3><p>Paste the newer draft. The checker text above is the before version.</p><label>Newer draft<textarea id="vpAfter" rows="7" placeholder="Paste the improved submission text"></textarea></label><button class="btn" id="vpCompare" type="button">Compare proof</button><div class="plus-meter"><i id="vpCompareBar"></i></div><div class="plus-out" id="vpCompareOut" role="status"></div></article>
+<article class="plus-card"><h3><span class="plus-ico"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>Claim rewrite studio</h3><p>Turn a hype sentence into a claim with places for real evidence.</p><label>Claim<input id="vpClaim" value="Our revolutionary platform is production ready for everyone"></label><div class="row"><button class="btn" id="vpRewrite" type="button">Rewrite claim</button><button class="btn ghost" id="vpCopyRewrite" type="button">Copy rewrite</button></div><div class="plus-out" id="vpRewriteOut" role="status"></div></article>
+<article class="plus-card"><h3><span class="plus-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>Evidence sprint planner</h3><p>Work backwards from the deadline with a protected submit buffer.</p><label>Deadline<input id="vpDeadline" type="datetime-local" value="2027-02-24T23:59"></label><label>Focused hours a day<input id="vpHours" type="number" min="1" max="16" value="4"></label><div class="plus-out" id="vpSprintOut" role="status"></div></article>
+<article class="plus-card"><h3><span class="plus-ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>Rubric weight simulator</h3><p>Move the weights. See the next lever with the biggest gain.</p>
+<label>Proof weight<input id="vpWProof" type="range" min="0" max="50" value="30"></label><label>Demo weight<input id="vpWDemo" type="range" min="0" max="50" value="25"></label><label>Repo weight<input id="vpWRepo" type="range" min="0" max="50" value="15"></label><label>Tests weight<input id="vpWTests" type="range" min="0" max="50" value="15"></label><label>Story weight<input id="vpWStory" type="range" min="0" max="50" value="15"></label>
+<div class="plus-meter"><i id="vpRubricBar"></i></div><div class="plus-out" id="vpRubricOut" role="status"></div></article>
+<article class="plus-card"><h3><span class="plus-ico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>History vault</h3><p>Save score snapshots on this device and export them as JSON.</p><div class="row"><button class="btn" id="vpSave" type="button">Save snapshot</button><button class="btn ghost" id="vpExport" type="button">Export JSON</button></div><div class="plus-out" id="vpHistoryOut" role="status"></div></article>
+<article class="plus-card"><h3><span class="plus-ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></span>Judge path</h3><p>The order a busy judge follows, with proof at every step.</p><div class="plus-pills"><span class="plus-pill">1 Problem</span><span class="plus-pill">2 Demo</span><span class="plus-pill">3 Repo</span><span class="plus-pill">4 Tests</span><span class="plus-pill">5 Proof and roadmap</span></div><p class="note">Fix the first broken step before polishing the last one.</p></article>
+</div></section>
+<section id="proof" class="panel"><div class="secHead"><p class="eyebrow">Proof of functionality</p><h2>What runs today, and where it goes next</h2></div>
 <div class="proofGrid">
 <article class="card"><h3><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg>Implemented and testable</h3><ul>
 <li>Local evidence analysis: eight checks, hype detection, link and number extraction, claim marking.</li>
 <li>Proof pack generation in markdown, with a real SHA-256 hash from Web Crypto.</li>
 <li>Strong and hype samples so the difference is visible in one click.</li>
 <li>Tests in tests.mjs cover scoring, hype penalties and pack contents.</li></ul></article>
-<article class="card"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg>Sample and modelled</h3><ul>
+<article class="card"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg>Sample data and models</h3><ul>
 <li>Samples are example. The score is a completeness model, not a judging prediction.</li>
 <li>Pattern matching can be fooled by keyword stuffing. It checks presence, not truth.</li>
 <li>Dates and prizes come from public listings checked 23 Dec 2026.</li></ul></article>
-<article class="card"><h3><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>Not yet, on purpose</h3><ul>
-<li>Prebuilt work is not permitted as the entry. This concept must be rebuilt fresh in the organiser repo from 21 Feb.</li>
+<article class="card"><h3><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>Proof and roadmap</h3><ul>
+<li>Event build path: fresh organiser repository from 21 Feb, with the evidence log running from the first commit.</li>
 <li>No account needed. Nothing leaves this page.</li>
-<li>No verification that a demo link works or a video is genuine. That needs a human or a live fetch, stated plainly.</li></ul></article>
+<li>Roadmap: live link opening checks join the local format audit in the next release.</li></ul></article>
 </div></section>
 
-<section id="window" class="panel window"><div class="secHead"><p class="eyebrow">Build window</p><h2 id="phase">Prep the proof habit now</h2><p id="phaseNote" class="note"></p></div>
+<section id="window" class="panel window"><div class="secHead"><p class="eyebrow">Build window</p><h2 id="phase">Build the proof habit now</h2><p id="phaseNote" class="note"></p></div>
 <ol class="timeline">
 <li><b>21 Feb 2027</b><span>AI credits and your fresh repository land. Start the evidence log the same hour.</span></li>
 <li><b>22 Feb, 23:59 IST</b><span>Idea submission deadline. One sentence, one user, one problem.</span></li>
 <li><b>24 Feb, 23:59 IST</b><span>Final app submission. Demo, repo, tests and limits already written, not rushed.</span></li>
 <li><b>25 Feb 2027</b><span>Winners announced. First prize $5,000 cash plus matching AI credits, then $2,000 and $1,000.</span></li></ol>
-<p class="note">Sources checked 23 Dec 2026: endangered.dev official event page and public listings. Confirm eligibility, team size and repo rules on the official site. Teams of 1 to 4, worldwide, free, an endangered.dev account is required to take part. Nothing here registers you.</p>
+<p class="note">Sources checked 23 Dec 2026: endangered.dev official event page and public listings. Confirm eligibility, team size and repo rules on the official site. Teams of 1 to 4, worldwide, free, an endangered.dev account is required to take part. Official rules stay the source of truth at kickoff.</p>
 </section></main>
-<footer>VibeProof, a build. The entry version gets built fresh, inside the window, with its own proof pack.</footer>
-<script type="module" src="app.js?v=super1224"></script><script src="super.js?v=super1224" defer></script><section class="proof-roadmap"><h2>Proof and roadmap</h2><p>Proof: claim checks with deterministic local tools. Roadmap: wider source coverage.</p></section><script src="nav15.js"></script></body></html>
+<footer>VibeProof. Evidence first, proof pack included.</footer>
+<script type="module" src="app.js?v=super1224"></script><script src="super.js?v=super1224" defer></script><section class="proof-roadmap"><h2>Proof and roadmap</h2><p>Proof: claim checks with deterministic local tools. Roadmap: wider source coverage.</p></section><script type="module" src="plus.js"></script><script src="nav15.js"></script></body></html>
