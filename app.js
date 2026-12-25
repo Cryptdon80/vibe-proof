@@ -1,4 +1,4 @@
-import * as V from "./logic.mjs";
+import * as V from "./logic.mjs?v=super1224";
 const $=id=>document.getElementById(id);
 const menuBtn=$("menuBtn"),menu=$("menu");
 menuBtn.onclick=()=>{const open=menu.classList.toggle("open");menuBtn.classList.toggle("open",open);

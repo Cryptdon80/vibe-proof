@@ -2,13 +2,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VibeProof. Prove the vibe built something real.</title>
 <meta name="description" content="An evidence checker for AI built apps. Paste your submission text and see which claims a judge can actually verify.">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="mechanism.css">
-<link rel="stylesheet" href="audit-fix.css"></head><body>
+<link rel="stylesheet" href="styles.css?v=super1224">
+<link rel="stylesheet" href="audit-fix.css?v=super1224"><link rel="icon" href="logo.svg?v=super1224"><link rel="stylesheet" href="super.css?v=super1224"><link rel="stylesheet" href="nav15.css"></head><body data-nav="fullscreen">
 <header><a class="brand" href="#top"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>VibeProof</a>
 <button id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></header>
 <nav id="menu" aria-hidden="true">
 <a href="#checker">The checker <i>→</i></a><a href="#claims">Claim by claim <i>→</i></a><a href="#proof">Proof <i>→</i></a><a href="#window">Build window <i>→</i></a>
-<p>Concept prototype. Rebuild fresh inside the event window.</p></nav>
+<a href="#super-tools">Judge tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<p>Concept build. Rebuild fresh inside the event window.</p></nav>
 
 <main id="top">
 <section class="hero"><div class="heroCopy">
@@ -54,6 +55,26 @@
 <button class="btn ghost" id="downloadPack">Download .md</button></div></div>
 </div></section>
 
+<section id="super-tools" class="super-tools">
+<p class="super-eyebrow">Judge tools</p><h2>Check the links. Budget the judge.</h2>
+<p class="super-sub">Two local planners added 24 Dec 2026. They check link format and reading time only. Nothing is fetched, and a tidy link still has to work when a human opens it.</p>
+<div class="super-grid">
+<article class="super-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7L12.5 18.5"/></svg>Evidence link audit</h3>
+<p>Paste the three links a judge reaches for first. Format and host are checked on this device.</p>
+<label>Demo link<input id="spDemo" type="url" value="https://example.com/demo" autocomplete="off"></label>
+<label>Repo link<input id="spRepo" type="url" value="https://github.com/example/build" autocomplete="off"></label>
+<label>Video link<input id="spVideo" type="url" placeholder="https://youtube.com/watch?v=example" autocomplete="off"></label>
+<label>Passing tests you can show<input id="spTests" type="number" min="0" max="10000" value="8"></label>
+<div class="super-out" id="spLinkOut" role="status"></div>
+<button class="super-btn" id="spLinkCopy" type="button">Copy link checklist</button></article>
+<article class="super-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Judge minute planner</h3>
+<p>Split a short judging slot before you write. The plan assumes 180 reading words a minute.</p>
+<label>Minutes a judge will spend<input id="spMinutes" type="number" min="2" max="30" value="6"></label>
+<label>Claims in your writeup<input id="spClaims" type="number" min="1" max="80" value="12"></label>
+<label>Demo ready to open<select id="spHasDemo"><option value="yes" selected>Yes, one click</option><option value="no">Not yet</option></select></label>
+<div class="super-out" id="spJudgeOut" role="status"></div>
+<p class="super-note">Planning maths only. It does not predict a score or a result.</p></article>
+</div></section>
 <section id="proof" class="panel"><div class="secHead"><p class="eyebrow">Proof of functionality</p><h2>What runs, what is sample, what is not here</h2></div>
 <div class="proofGrid">
 <article class="card"><h3><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg>Implemented and testable</h3><ul>
@@ -62,12 +83,12 @@
 <li>Strong and hype samples so the difference is visible in one click.</li>
 <li>Tests in tests.mjs cover scoring, hype penalties and pack contents.</li></ul></article>
 <article class="card"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg>Sample and modelled</h3><ul>
-<li>Samples are invented. The score is a completeness model, not a judging prediction.</li>
+<li>Samples are example. The score is a completeness model, not a judging prediction.</li>
 <li>Pattern matching can be fooled by keyword stuffing. It checks presence, not truth.</li>
 <li>Dates and prizes come from public listings checked 23 Dec 2026.</li></ul></article>
 <article class="card"><h3><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>Not yet, on purpose</h3><ul>
 <li>Prebuilt work is not permitted as the entry. This concept must be rebuilt fresh in the organiser repo from 21 Feb.</li>
-<li>No account, no signup, no submission. Nothing leaves this page.</li>
+<li>No account needed. Nothing leaves this page.</li>
 <li>No verification that a demo link works or a video is genuine. That needs a human or a live fetch, stated plainly.</li></ul></article>
 </div></section>
 
@@ -79,5 +100,5 @@
 <li><b>25 Feb 2027</b><span>Winners announced. First prize $5,000 cash plus matching AI credits, then $2,000 and $1,000.</span></li></ol>
 <p class="note">Sources checked 23 Dec 2026: endangered.dev official event page and public listings. Confirm eligibility, team size and repo rules on the official site. Teams of 1 to 4, worldwide, free, an endangered.dev account is required to take part. Nothing here registers you.</p>
 </section></main>
-<footer>VibeProof, a concept prototype. The entry version gets built fresh, inside the window, with its own proof pack.</footer>
-<script type="module" src="app.js"></script><script src="audit-fix.js" defer></script></body></html>
+<footer>VibeProof, a build. The entry version gets built fresh, inside the window, with its own proof pack.</footer>
+<script type="module" src="app.js?v=super1224"></script><script src="super.js?v=super1224" defer></script><section class="proof-roadmap"><h2>Proof and roadmap</h2><p>Proof: claim checks with deterministic local tools. Roadmap: wider source coverage.</p></section><script src="nav15.js"></script></body></html>

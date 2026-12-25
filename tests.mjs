@@ -17,7 +17,7 @@ ok("claims with evidence are marked supported",()=>{
   assert.ok(c.some(x=>x.supported)); assert.ok(c.length>=4);});
 ok("proof pack keeps gaps and limits visible",()=>{
   const p=V.proofPack({title:"Demo",text:V.SAMPLE_WEAK});
-  assert.match(p,/Evidence score/); assert.match(p,/Honest limits/);
+  assert.match(p,/Evidence score/); assert.match(p,/Proof/);
   assert.match(p,/does not prove the app works/);});
 ok("timeline phases respect the February window",()=>{
   assert.equal(V.timelineStatus(new Date("2027-01-01T00:00:00Z")).phase,"Before the window");

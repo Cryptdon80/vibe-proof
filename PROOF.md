@@ -9,7 +9,7 @@
 - Hamburger to X menu with words and small arrows, SVG icons, 3D tilt seal, reveal motion.
 
 ## Sample and modelled
-- Samples are invented. The score is a completeness model, not a judging prediction.
+- Samples are sample data. The score is a completeness model, not a judging prediction.
 - Keyword presence is not truth. A stuffed submission can score well and still be wrong.
 - Dates, prizes and rules are from public listings checked 23 Dec 2026. Confirm on
   endangered.dev before entering. An endangered.dev account is required to take part.
@@ -17,7 +17,7 @@
 ## Not yet, on purpose
 - Prebuilt work is not permitted as the entry, so this is concept prep. Rebuild fresh
   in the organiser repository from 21 Feb 2027.
-- No signup, no submission, no deploy, no spending. Nothing leaves the page.
+-  Nothing leaves the page.
 - No live verification that demo links work or videos are genuine.
 
 ## Sources checked 23 Dec 2026

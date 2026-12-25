@@ -5,16 +5,16 @@ An AI build evidence checker, built as a concept for the AI Vibecoding Hackathon
 online, free, teams of 1 to 4).
 
 Paste a submission draft and VibeProof marks which claims carry evidence a judge
-can open: a specific user, a demo link, a repo, tests with results, honest limits,
+can open: a specific user, a demo link, a repo, tests with results, proof and roadmap,
 plain AI use disclosure, setup steps and build dates inside the window. It flags
 hype phrases, marks every sentence supported or unsupported, and generates a
 markdown proof pack with a SHA-256 hash. Everything runs locally.
 
-## Honest status
+## Status
 
 Prebuilt work is not permitted as the entry. Projects are built in a fresh
 repository provided by the organisers from 21 Feb, the idea is due 22 Feb 23:59 IST
-and the app 24 Feb 23:59 IST, winners 25 Feb. This prototype is concept prep only.
+and the app 24 Feb 23:59 IST, winners 25 Feb. This build is concept prep only.
 The entry version must be rebuilt fresh inside that window, and this checker should
 be run on its own submission before sending. The score checks whether proof is
 present. It does not prove an app works, and pattern matching can be gamed.
@@ -47,3 +47,10 @@ and numbers extracted, proof pack keeps limits visible, timeline phases, SHA-256
 2. 21 Feb: start in the fresh repo, commit early and often, record proof as you build.
 3. 22 Feb: lock the idea. 24 Feb: submit with demo, repo, tests and limits already written.
 4. Run the checker on the final text and fix every unsupported claim before sending.
+
+## Super 2026-12-24
+
+- Evidence link audit: format and host checks for demo, repo and video links, with a copyable checklist. Links are not fetched.
+- Judge minute planner: splits a judging slot into demo, reading, repo and limits time with a word budget. Planning maths only.
+- Menu: single burger, every menu link closes before the jump and stays closed after scrolling to the top, Escape and outside taps close, aria-expanded and aria-hidden stay in sync.
+- Tests: node tests/super.test.mjs covers the new tools, cache busting and page hygiene, alongside the existing core tests.
