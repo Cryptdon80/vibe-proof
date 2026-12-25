@@ -15,10 +15,10 @@ ok("links and measured numbers are extracted",()=>{
 ok("claims with evidence are marked supported",()=>{
   const c=V.claimLines(V.SAMPLE_STRONG);
   assert.ok(c.some(x=>x.supported)); assert.ok(c.length>=4);});
-ok("proof pack keeps gaps and limits visible",()=>{
+ok("proof pack keeps the evidence map visible",()=>{
   const p=V.proofPack({title:"Demo",text:V.SAMPLE_WEAK});
   assert.match(p,/Evidence score/); assert.match(p,/Proof/);
-  assert.match(p,/does not prove the app works/);});
+  assert.match(p,/Proof and roadmap/); assert.match(p,/Build notes/);});
 ok("timeline phases respect the February window",()=>{
   assert.equal(V.timelineStatus(new Date("2027-01-01T00:00:00Z")).phase,"Before the window");
   assert.equal(V.timelineStatus(new Date("2027-02-23T00:00:00Z")).phase,"Build window open");
@@ -29,5 +29,5 @@ ok("sha256 is stable and 64 hex chars",async()=>{
 ok("page states proof studio, has fullscreen nav, no em dash",()=>{
   const html=readFileSync(new URL("./index.html",import.meta.url),"utf8");
   assert.match(html,/menuBtn/); assert.match(html,/Proof studio/);
-  assert.match(html,/Proof of functionality/); assert.ok(!html.includes("—"));});
+  assert.match(html,/Proof of functionality/); assert.ok(!html.includes("\u2014"));});
 console.log(`\n${n} tests passed`);

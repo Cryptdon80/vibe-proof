@@ -24,6 +24,8 @@ SHA-256 hash. Everything runs locally.
     python3 -m http.server 8000
     node tests.mjs
     node tests/plus.test.mjs
+    node tests/super.test.mjs
+    node tests/live.test.mjs
 
 ## Proof and roadmap
 
@@ -43,3 +45,9 @@ release. Event path: fresh organiser repository from 21 Feb, idea due
 - Fullscreen nav, proof studio and judge tools preserved.
 
 Run the live tests with node tests/live.test.mjs.
+
+## Night polish, 25 Dec 2026
+
+- Light and dark switch in the header, before the fullscreen menu button, with readable dark surfaces across checker, lab, studio and judge tools.
+- Fullscreen menu carries all seven sections with modern icons; each link closes the panel and lands on its section.
+- Single following header row on mobile, proof and roadmap closing section inside the page, professional proof copy throughout.

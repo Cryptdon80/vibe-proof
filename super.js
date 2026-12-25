@@ -124,7 +124,7 @@
     }
     function runJudge(){
       var p=judgePlan({minutes:val("spMinutes"),claims:val("spClaims"),hasDemo:val("spHasDemo")});
-      setOut("spJudgeOut","<strong>"+p.wordBudget+" reading words fit this slot</strong>\nDemo "+p.demoSec+"s, reading "+p.readSec+"s, repo "+p.repoSec+"s, limits "+p.limitsSec+"s.\n"+esc(p.verdict));
+      setOut("spJudgeOut","<strong>"+p.wordBudget+" reading words fit this slot</strong>\nDemo "+p.demoSec+"s, reading "+p.readSec+"s, repo "+p.repoSec+"s, proof and roadmap "+p.limitsSec+"s.\n"+esc(p.verdict));
     }
     ["spDemo","spRepo","spVideo","spTests"].forEach(function(id){on(id,runLinks);});
     ["spMinutes","spClaims","spHasDemo"].forEach(function(id){on(id,runJudge);});

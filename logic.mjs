@@ -21,7 +21,7 @@ export function analyse(text=""){
   if(links.length===0)score-=8; if(numbers.length===0)score-=5;
   score=Math.max(0,Math.min(100,score));
   const missing=checks.filter(c=>!c.ok);
-  const grade=score>=85?"Judge ready":score>=65?"Close, close the gaps":score>=40?"Claims ahead of evidence":"Not submittable yet";
+  const grade=score>=85?"Judge ready":score>=65?"Close, strengthen the proof":score>=40?"Claims ahead of evidence":"Proof to build";
   return {checks,passed,total:checks.length,hype,links,numbers,score,grade,missing,
     words:t.trim()?t.trim().split(/\s+/).length:0};
 }
@@ -41,7 +41,7 @@ export function proofPack({title="Untitled build",text="",result}){
   const r=result||analyse(text);
   const rows=r.checks.map(c=>`- [${c.ok?"x":" "}] ${c.label}`).join("\n");
   const hype=r.hype.length?r.hype.map(h=>`- Remove or prove: "${h}"`).join("\n"):"- None found.";
-  return `# ${title} - proof pack\n\nEvidence score: ${r.score}/100 (${r.grade}). This score checks whether proof is present. It does not prove the app works.\n\n## Evidence present\n${rows}\n\n## Links found\n${r.links.length?r.links.map(l=>"- "+l).join("\n"):"- None. Add the demo and repo links."}\n\n## Numbers claimed\n${r.numbers.length?r.numbers.map(n=>"- "+n).join("\n"):"- None. Add one measured number with how you measured it."}\n\n## Hype to remove or prove\n${hype}\n\n## Proof to write before submitting\n- What is sample or mock data:\n- Roadmap next release:\n- What breaks first at scale:\n\n## AI use, stated plainly\n- Tools used:\n- What the human decided:\n- How output was checked:\n`;
+  return `# ${title} - proof pack\n\nEvidence score: ${r.score}/100 (${r.grade}). This score maps the proof present, check by check.\n\n## Evidence present\n${rows}\n\n## Links found\n${r.links.length?r.links.map(l=>"- "+l).join("\n"):"- None. Add the demo and repo links."}\n\n## Numbers claimed\n${r.numbers.length?r.numbers.map(n=>"- "+n).join("\n"):"- None. Add one measured number with how you measured it."}\n\n## Hype to remove or prove\n${hype}\n\n## Proof and roadmap\n- Sample data, labelled:\n- Roadmap, next release:\n- Scale path:\n\n## Build notes\n- Tools used:\n- Decisions made:\n- How output was checked:\n`;
 }
 export async function sha256(text){
   const buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(String(text)));
