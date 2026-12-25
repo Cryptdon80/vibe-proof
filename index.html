@@ -3,12 +3,12 @@
 <title>VibeProof. Prove the vibe built something real.</title>
 <meta name="description" content="An evidence checker for AI built apps. Paste your submission text and see which claims a judge can actually verify.">
 <link rel="stylesheet" href="styles.css?v=super1224">
-<link rel="stylesheet" href="audit-fix.css?v=super1224"><link rel="icon" href="logo.svg?v=super1224"><link rel="stylesheet" href="super.css?v=super1224"><link rel="stylesheet" href="nav15.css"><link rel="stylesheet" href="plus.css"></head><body data-nav="fullscreen">
+<link rel="stylesheet" href="audit-fix.css?v=super1224"><link rel="icon" href="logo.svg?v=super1224"><link rel="stylesheet" href="super.css?v=super1224"><link rel="stylesheet" href="nav15.css"><link rel="stylesheet" href="plus.css"><link rel="stylesheet" href="live.css?v=live3d1225"></head><body data-nav="fullscreen">
 <header><a class="brand" href="#top"><span class="mark"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>VibeProof</a>
 <button id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></header>
 <nav id="menu" aria-hidden="true">
 <a href="#checker">The checker <i>→</i></a><a href="#claims">Claim by claim <i>→</i></a><a href="#proof">Proof <i>→</i></a><a href="#window">Build window <i>→</i></a>
-<a href="#studio">Proof studio <i>→</i></a><a href="#super-tools">Judge tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="#live-lab">Live proof lab <i>→</i></a><a href="#studio">Proof studio <i>→</i></a><a href="#super-tools">Judge tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <p>Evidence first. Proof a judge can open.</p></nav>
 
 <main id="top">
@@ -18,13 +18,27 @@
 <p class="lead">VibeProof reads your submission text the way a tired judge does. It marks which claims come with evidence a stranger can open, which are hype, and what to fix before the deadline. Everything runs locally in this page.</p>
 <div class="cta"><a class="btn" href="#checker">Check my evidence</a><a class="btn ghost" href="#proof">See what is real</a></div>
 <ul class="facts"><li><b>8</b> evidence checks</li><li><b>0</b> uploads, all local</li><li><b>1</b> proof pack out</li><li><b>Worldwide</b> online</li></ul>
+<div class="live-ticker" aria-live="polite"><span><i></i><b id="tickerScore">Strong sample loaded</b></span><span>Live 3D proof cube</span><span>Judge replay ready</span></div>
 </div>
 <div class="stage" aria-hidden="true"><div class="tilt" id="tilt">
+<div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div>
+<div class="proof-cube-wrap"><div class="proof-cube" aria-hidden="true">
+<div class="face face-front"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4Z"/></svg>Demo<small>openable</small></div>
+<div class="face face-right"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 4l-2 16"/></svg>Repo<small>code inside</small></div>
+<div class="face face-back"><svg viewBox="0 0 24 24"><path d="M10 3h4M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/></svg>Tests<small>result shown</small></div>
+<div class="face face-left"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg>Proof<small>pack sealed</small></div>
+<div class="face face-top"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Score<small>live</small></div>
+<div class="face face-bottom"><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg>Ready<small>judge path</small></div>
+</div></div>
+<span class="orbit-chip chip-play"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4Z"/></svg></span>
+<span class="orbit-chip chip-code"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg></span>
+<span class="orbit-chip chip-flask"><svg viewBox="0 0 24 24"><path d="M10 3h4M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></span>
+<span class="orbit-chip chip-shield"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></span>
 <div class="seal"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
 <strong id="heroScore">-</strong><span id="heroGrade">Paste a submission to score it</span></div>
 <div class="floatCard f1">Demo link<b>openable</b></div>
 <div class="floatCard f2">Tests<b>14 passed</b></div>
-<div class="floatCard f3">Limits<b>stated plainly</b></div>
+<div class="floatCard f3">Proof and roadmap<b>stated plainly</b></div>
 </div></div></section>
 
 <section id="checker" class="panel"><div class="secHead"><p class="eyebrow">The checker</p><h2>Paste it like a judge will read it</h2>
@@ -32,11 +46,12 @@
 <div class="grid">
 <div class="card controls">
 <label>Build name<input id="title" value="My vibecoded build"></label>
-<label>Submission text<textarea id="text" rows="14" placeholder="What it does, for whom, demo link, repo link, tests, limits, how AI was used, setup steps, build dates"></textarea></label>
+<label>Submission text<textarea id="text" rows="14" placeholder="What it does, for whom, demo link, repo link, tests, proof and roadmap, build notes, setup steps, build dates"></textarea></label>
 <div class="row"><button class="btn" id="check">Check evidence</button>
 <button class="btn ghost" id="sampleStrong">Strong sample</button>
 <button class="btn ghost" id="sampleWeak">Hype sample</button></div>
 <p id="meta" class="note"></p>
+<div class="checker-live" aria-live="polite"><span><b id="liveWords">0</b> words</span><span><b id="liveLinks">0</b> links</span><span><b id="liveNumbers">0</b> numbers</span><span><b id="liveHype">0</b> hype flags</span><span>Live as you type</span></div>
 </div>
 <div class="results">
 <div class="card scoreCard"><div class="donut"><svg viewBox="0 0 120 120"><circle class="ringBg" cx="60" cy="60" r="50"/><circle id="ring" class="ring" cx="60" cy="60" r="50"/></svg>
@@ -45,6 +60,40 @@
 <div class="card"><h3>Fix these first</h3><ul id="fixes" class="fixes"><li class="note">Missing evidence and hype phrases land here, in the order a judge would trip over them.</li></ul></div>
 </div></div></section>
 
+
+<section id="live-lab" class="live-lab">
+<div class="live-head"><div class="secHead"><p class="eyebrow">Live proof lab</p><h2>Watch a judge read it, live</h2>
+<p>Replay the eight judge stops, see the evidence radar move as you type, check every link a judge will open, and leave with a 60 second demo script.</p></div>
+<div><p class="eyebrow">Final submission countdown</p><div class="countdown" aria-label="Countdown to final submission">
+<div><b id="cdDays">-</b><span>Days</span></div><div><b id="cdHours">-</b><span>Hours</span></div>
+<div><b id="cdMins">-</b><span>Mins</span></div><div><b id="cdSecs">-</b><span>Secs</span></div></div></div></div>
+<div class="live-grid">
+<article class="live-card"><h3><span class="live-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4Z"/></svg></span>Judge replay</h3>
+<p>Press play. Each stop lights up in the order a tired judge checks it, green where evidence is present, pink where the gap is.</p>
+<div class="replay-bar"><i id="replayBar"></i></div><div class="replay-track" id="replayTrack"></div>
+<p class="note" id="replayVerdict" role="status"></p>
+<button class="btn" id="replayPlay" type="button">Play judge replay</button></article>
+<article class="live-card"><h3><span class="live-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></span>Evidence radar</h3>
+<p>Six proof axes from the same draft. The shape grows as real evidence lands, and shrinks where hype does the talking.</p>
+<div class="radar-wrap"><svg id="radarSvg" viewBox="0 0 220 220" role="img" aria-label="Evidence radar chart"></svg><div id="axisRows"></div></div></article>
+<article class="live-card"><h3><span class="live-ico"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7L12.5 18.5"/></svg></span>Link health board</h3>
+<p>Every link in your draft, sorted into demo, repo, video, submission and docs, exactly where a judge will click first.</p>
+<div class="link-board" id="linkBoard"></div>
+<div class="row"><button class="btn ghost" id="copyLinks" type="button">Copy link board</button></div></article>
+<article class="live-card"><h3><span class="live-ico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5Z"/><path d="M8 8h8M8 12h5"/></svg></span>Claim heatmap</h3>
+<p>Green sentences carry a link, a test, a number or a stated proof point. Pink sentences ask a judge to trust you.</p>
+<div class="support-meter"><i id="supportFill"></i></div><p class="note" id="supportText" role="status"></p>
+<div class="heat" id="heatMap"></div></article>
+<article class="live-card"><h3><span class="live-ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="m16 10 5-3v10l-5-3"/></svg></span>60 second demo script</h3>
+<p>A timed script built from your score and gaps. Product first, repo and tests second, proof and roadmap to close.</p>
+<div class="script-out" id="scriptOut"></div>
+<div class="row"><button class="btn" id="copyScript" type="button">Copy demo script</button></div></article>
+<article class="live-card"><h3><span class="live-ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></span>Proof path, animated</h3>
+<p>The winning order, with live icons. Fix the first broken step before polishing the last one.</p>
+<div class="plus-pills"><span class="plus-pill">1 Problem</span><span class="plus-pill">2 Live demo</span><span class="plus-pill">3 Repo</span><span class="plus-pill">4 Tests</span><span class="plus-pill">5 Numbers</span><span class="plus-pill">6 Proof and roadmap</span></div>
+<p class="note">Everything in this lab runs on this device from the draft above. Edit the draft and the cube score, radar, replay, links and heatmap move with you.</p>
+<div class="row"><a class="btn" href="#checker">Edit my draft</a><a class="btn ghost" href="#studio">Open proof studio</a></div></article>
+</div></section>
 <section id="claims" class="panel"><div class="secHead"><p class="eyebrow">Claim by claim</p><h2>Every sentence, supported or not</h2></div>
 <div class="grid">
 <div class="card"><h3>Sentences</h3><ul id="claimList" class="claims"><li class="note">Run the checker and each claim is marked supported when it carries a link, a test, a number or a stated limit.</li></ul></div>
@@ -92,7 +141,7 @@
 <li>Local evidence analysis: eight checks, hype detection, link and number extraction, claim marking.</li>
 <li>Proof pack generation in markdown, with a real SHA-256 hash from Web Crypto.</li>
 <li>Strong and hype samples so the difference is visible in one click.</li>
-<li>Tests in tests.mjs cover scoring, hype penalties and pack contents.</li></ul></article>
+<li>Tests cover scoring, hype penalties, pack contents, radar, replay, links, heatmap and demo script.</li><li>Live proof lab: judge replay, evidence radar, link health board, claim heatmap, 60 second demo script and submission countdown.</li></ul></article>
 <article class="card"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg>Sample data and models</h3><ul>
 <li>Samples are example. The score is a completeness model, not a judging prediction.</li>
 <li>Pattern matching can be fooled by keyword stuffing. It checks presence, not truth.</li>
@@ -112,4 +161,4 @@
 <p class="note">Sources checked 23 Dec 2026: endangered.dev official event page and public listings. Confirm eligibility, team size and repo rules on the official site. Teams of 1 to 4, worldwide, free, an endangered.dev account is required to take part. Official rules stay the source of truth at kickoff.</p>
 </section></main>
 <footer>VibeProof. Evidence first, proof pack included.</footer>
-<script type="module" src="app.js?v=super1224"></script><script src="super.js?v=super1224" defer></script><section class="proof-roadmap"><h2>Proof and roadmap</h2><p>Proof: claim checks with deterministic local tools. Roadmap: wider source coverage.</p></section><script type="module" src="plus.js"></script><script src="nav15.js"></script></body></html>
+<script type="module" src="app.js?v=super1224"></script><script src="super.js?v=super1224" defer></script><section class="proof-roadmap"><h2>Proof and roadmap</h2><p>Proof: claim checks with deterministic local tools. Roadmap: wider source coverage.</p></section><script type="module" src="plus.js"></script><script src="nav15.js"></script><script type="module" src="live.js?v=live3d1225"></script></body></html>

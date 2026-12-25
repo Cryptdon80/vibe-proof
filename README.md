@@ -32,3 +32,14 @@ minute planner and proof studio tools, all covered by tests.
 Roadmap: live link opening checks and wider source coverage in the next
 release. Event path: fresh organiser repository from 21 Feb, idea due
 22 Feb 23:59 IST, app due 24 Feb 23:59 IST, winners 25 Feb.
+
+## Live 3D proof lab, added 25 Dec 2026
+
+- Solid rotating 3D proof cube with Demo, Repo, Tests, Proof, Score and Ready faces, orbit rings and animated icon chips. The score seal sits below the cube so no card is covered.
+- Strong sample loads first, so the checker, score, claims and proof pack are filled on open. Editing the draft rechecks live as you type.
+- Judge replay: eight animated judge stops with icons and verdicts.
+- Evidence radar: six proof axes with animated bars.
+- Link health board, claim heatmap with support meter, 60 second demo script generator and a ticking submission countdown.
+- Fullscreen nav, proof studio and judge tools preserved.
+
+Run the live tests with node tests/live.test.mjs.

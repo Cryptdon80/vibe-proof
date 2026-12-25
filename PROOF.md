@@ -15,3 +15,4 @@
 - Live link opening checks in the next release.
 - Wider source coverage and judging platform connection.
 - Fresh organiser repository from 21 Feb, evidence log from the first commit.
+- Live proof lab with judge replay, evidence radar, link classification, claim support ratio, demo script and countdown, covered by tests/live.test.mjs.
