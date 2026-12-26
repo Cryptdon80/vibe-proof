@@ -16,3 +16,4 @@ header .menu-btn,header .burger,header .cl-burger,header .hamburger,header #menu
 
 header a[href="screenshot-diff.html"]{order:1!important}header #themeBtn{order:2!important}header #menuBtn{order:3!important}
 
+header a[href="screenshot-diff.html"]{position:fixed!important;right:210px!important;top:34px!important;z-index:1000!important}header #themeBtn{position:fixed!important;right:110px!important;top:28px!important;z-index:1000!important}header #menuBtn{position:fixed!important;right:24px!important;top:28px!important;z-index:1000!important}
