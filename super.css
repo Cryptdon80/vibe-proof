@@ -30,3 +30,4 @@ header .brand{color:var(--sink)}
 @keyframes superFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
 @media(max-width:760px){.super-grid{grid-template-columns:1fr}.super-tools{padding:42px 0 48px}.super-card{padding:19px}.super-orbit{gap:9px}.super-tile{min-width:68px;padding:10px 8px}}
 @media(prefers-reduced-motion:reduce){.super-tile,.super-card{animation:none;transition:none;transform:none}}
+a[href="screenshot-diff.html"]{display:none!important}
