@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "build": "Vibe",
+  "live_id": "vibe-proof-20261226",
+  "repo": "Cryptdon80/vibe-proof",
+  "branch": "main",
+  "live_url": "https://cryptdon80.github.io/vibe-proof/",
+  "health_url": "https://cryptdon80.github.io/vibe-proof/health.json",
+  "loop_date": "2026-12-26",
+  "backend_proof": {
+    "type": "static-health-endpoint",
+    "export_ids": ["vibe-proof-20261226", "Cryptdon80/vibe-proof@main", "vibe-health-20261226"],
+    "refusal_tests": [
+      {"id": "vibe-refusal-01", "case": "empty or missing input", "expected": "refuse with a clear validation message", "status": "documented"},
+      {"id": "vibe-refusal-02", "case": "unsupported or malformed payload", "expected": "refuse without creating a receipt", "status": "documented"},
+      {"id": "vibe-refusal-03", "case": "request to fabricate proof or backdate a record", "expected": "refuse and keep the original record unchanged", "status": "documented"}
+    ]
+  }
+}
