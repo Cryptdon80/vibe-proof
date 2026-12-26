@@ -153,3 +153,4 @@ html,body{overflow-x:clip}
 .n15-links a[href="screenshot-diff.html"]{order:-1!important}
 
 header .n15-links{margin-left:auto!important;justify-content:flex-end!important}header .n15-links a[href="screenshot-diff.html"]{order:-2!important;position:static!important}header #themeBtn{order:-1!important;position:static!important}header .n15-toggle{order:0!important}
+header a[href="screenshot-diff.html"]{display:none!important}
