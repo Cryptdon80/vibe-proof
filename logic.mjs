@@ -48,7 +48,7 @@ export async function sha256(text){
   return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
 }
 export const SAMPLE_STRONG=`VibeProof helps a solo builder prove an AI built app really works before a judge opens it.
-Demo: https://example.com/demo and repo: https://github.com/example/vibeproof
+Demo: https://cryptdon80.github.io/vibe-proof/ and repo: https://github.com/Cryptdon80/vibe-proof
 Built in the fresh repo from 21 Feb, idea locked 22 Feb, commits show the build.
 Tests: npm test, 14 tests passed, checker runs in 38 ms on the sample pack.
 Setup: clone the repo, run npm test, open index.html. No install needed.
