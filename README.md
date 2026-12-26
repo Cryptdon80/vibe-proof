@@ -1,6 +1,6 @@
 # VibeProof
 
-Evidence checker for AI built apps, for the AI Vibecoding Hackathon 2027
+Evidence checker for hackathon apps, for the AI Vibecoding Hackathon 2027
 ($5,000 first prize plus matching AI credits, 21 to 25 Feb 2027, worldwide,
 online, free, teams of 1 to 4).
 

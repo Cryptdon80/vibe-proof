@@ -1,5 +1,5 @@
 /* Super 2026-12-24 layer for vibeproof: menu ownership, first screen motion
-   where needed, and two deterministic local tools. No network, no fake claims. */
+   where needed, and two deterministic local tools. No network, clear proof claims. */
 (function(root){
   "use strict";
 
