@@ -13,3 +13,6 @@ header .menu-btn,header .burger,header .cl-burger,header .hamburger,header #menu
 .cl-panel.open{width:100vw!important;min-width:50vw!important;min-height:100dvh!important;box-sizing:border-box!important}
 #menu.open a{font-size:19px!important;line-height:1.35!important}
 }
+
+header a[href="screenshot-diff.html"]{order:1!important}header #themeBtn{order:2!important}header #menuBtn{order:3!important}
+
